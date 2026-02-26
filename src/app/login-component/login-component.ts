@@ -39,6 +39,7 @@ export class LoginComponent implements OnInit{
     //   error: () => {
     //     this.snackBar.open('Invalid credentials', 'Close', { duration: 3000 });
     //   }
+    
     // });
   }
 
