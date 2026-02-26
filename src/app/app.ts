@@ -12,4 +12,5 @@ import { LoginComponent } from './login-component/login-component';
 })
 export class App {
   protected readonly title = signal('mobile-recharge-application');
+  //checking to comit to master branch
 }

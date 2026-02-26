@@ -27,6 +27,8 @@ export class LoginComponent implements OnInit{
   }
 
   onLogin() {
+
+    //commiting to master
     // if (this.loginForm.invalid) return;
 
     // this.authService.login(this.loginForm.value).subscribe({
